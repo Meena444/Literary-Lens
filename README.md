@@ -1,1 +1,1 @@
-# Literary-Lens
+# LiteraryLens
